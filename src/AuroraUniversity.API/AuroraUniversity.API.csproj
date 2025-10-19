@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AuroraUniversity.Application\AuroraUniversity.Application.csproj" />
+    <ProjectReference Include="..\AuroraUniversity.Infrastructure\AuroraUniversity.Infrastructure.csproj" />
+    <ProjectReference Include="..\AuroraUniversity.Domain\AuroraUniversity.Domain.csproj" />
+  </ItemGroup>
+</Project>
